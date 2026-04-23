@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.grid {
+    width: 300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+}
+
+.hole {
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+}
+
+.mole {
+    background-color: brown;
+}
